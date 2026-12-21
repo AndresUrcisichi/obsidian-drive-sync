@@ -1,0 +1,8 @@
+# Changes to CI, agent configuration, the check script and release metadata
+# need the owner's review.
+/.github/          @AndresUrcisichi
+/.claude/          @AndresUrcisichi
+/scripts/check.sh  @AndresUrcisichi
+/package.json      @AndresUrcisichi
+/tsconfig.json     @AndresUrcisichi
+/manifest.json     @AndresUrcisichi
